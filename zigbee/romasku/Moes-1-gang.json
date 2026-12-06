@@ -67,7 +67,9 @@
           "attribute": "FF02_relayIndicator",
           "zclDataType": "BOOLEAN"
         }
-      ],
+      ]
+    },
+    {
       "link": [
         {
           "endpoint": 1,
