@@ -1,0 +1,1028 @@
+{
+  "manufacturer": "MoesHouse",
+  "model": "TS0011____",
+  "manufacturerIds": [
+    "18ejxno0"
+  ],
+  "modelIds": [
+    "Moes-2-gang"
+  ],
+  "catalogId": 4099,
+  "issue": "https://github.com/sprut/Hub/issues/4939",
+  "template": [],
+  "init": [
+    {
+      "zcl": [
+        {
+          "endpoint": 1,
+          "cluster": "0000_Basic",
+          "attribute": "FF02_multiPressResetCount",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "0010_SwitchActions",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF00_switchMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF01_relayMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF05_bindedMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF03_longPressDuration",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF04_levelMoveRate",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "0010_SwitchActions",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF00_switchMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF01_relayMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF05_bindedMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF03_longPressDuration",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF04_levelMoveRate",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "FF01_relayIndicatorMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "FF02_relayIndicator",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "FF01_relayIndicatorMode",
+          "zclDataType": "ENUMERATION_8_BIT"
+        },
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "FF02_relayIndicator",
+          "zclDataType": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0012_MultistateInputBasic",
+          "attribute": "0055_PresentValue"
+        }
+      ],
+      "bind": true,
+      "report": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0012_MultistateInputBasic",
+          "attribute": "0055_PresentValue"
+        }
+      ],
+      "bind": true,
+      "report": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "0000_OnOff"
+        }
+      ],
+      "bind": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "FF02_relayIndicator"
+        }
+      ],
+      "report": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "0000_OnOff"
+        }
+      ],
+      "bind": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "FF02_relayIndicator"
+        }
+      ],
+      "report": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0006_OnOff",
+          "output": true
+        }
+      ],
+      "name": "Биндинг кнопки",
+      "visibleBind": true,
+      "visibleBindGroup": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "output": true
+        }
+      ],
+      "name": "Биндинг реле",
+      "visibleBind": true,
+      "visibleBindGroup": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0008_LevelControl",
+          "output": true
+        }
+      ],
+      "name": "Прямая работа яркость",
+      "visibleBind": true,
+      "visibleBindGroup": true
+    }
+  ],
+  "services": [
+    {
+      "type": "StatelessProgrammableSwitch",
+      "visible": false,
+      "name": "Клавиша 1",
+      "characteristics": [
+        {
+          "type": "ProgrammableSwitchEvent",
+          "link": [
+            {
+              "endpoint": 1,
+              "cluster": "0012_MultistateInputBasic",
+              "attribute": "0055_PresentValue",
+              "map": {
+                "SINGLE_PRESS": "1",
+                "LONG_PRESS": "2"
+              }
+            }
+          ],
+          "validValues": "SINGLE_PRESS,LONG_PRESS"
+        },
+        {
+          "type": "ServiceLabelIndex",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "StatelessProgrammableSwitch",
+      "visible": false,
+      "name": "Клавиша 2",
+      "characteristics": [
+        {
+          "type": "ProgrammableSwitchEvent",
+          "link": [
+            {
+              "endpoint": 2,
+              "cluster": "0012_MultistateInputBasic",
+              "attribute": "0055_PresentValue",
+              "map": {
+                "SINGLE_PRESS": "1",
+                "LONG_PRESS": "2"
+              }
+            }
+          ],
+          "validValues": "SINGLE_PRESS,LONG_PRESS"
+        },
+        {
+          "type": "ServiceLabelIndex",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "type": "Switch",
+      "name": "Реле 1",
+      "characteristics": [
+        {
+          "type": "On",
+          "link": [
+            {
+              "endpoint": 3,
+              "cluster": "0006_OnOff",
+              "attribute": "0000_OnOff"
+            }
+          ],
+          "value": true
+        }
+      ]
+    },
+    {
+      "type": "Switch",
+      "name": "Реле 2",
+      "characteristics": [
+        {
+          "type": "On",
+          "link": [
+            {
+              "endpoint": 4,
+              "cluster": "0006_OnOff",
+              "attribute": "0000_OnOff"
+            }
+          ],
+          "value": true
+        }
+      ]
+    },
+    {
+      "type": "Switch",
+      "name": "Индикатор 1",
+      "visible": false,
+      "characteristics": [
+        {
+          "type": "On",
+          "link": [
+            {
+              "endpoint": 3,
+              "cluster": "0006_OnOff",
+              "attribute": "FF02_relayIndicator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Switch",
+      "name": "Индикатор 2",
+      "visible": false,
+      "characteristics": [
+        {
+          "type": "On",
+          "link": [
+            {
+              "endpoint": 4,
+              "cluster": "0006_OnOff",
+              "attribute": "FF02_relayIndicator"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ContactSensor",
+      "name": "Клавиша 1",
+      "visible": false,
+      "characteristics": [
+        {
+          "type": "ContactSensorState",
+          "link": [
+            {
+              "endpoint": 1,
+              "cluster": "0012_MultistateInputBasic",
+              "attribute": "0055_PresentValue"
+            }
+          ]
+        },
+        {
+          "type": "Name",
+          "value": "Клавиша 1"
+        }
+      ]
+    },
+    {
+      "type": "ContactSensor",
+      "name": "Клавиша 2",
+      "visible": false,
+      "characteristics": [
+        {
+          "type": "ContactSensorState",
+          "link": [
+            {
+              "endpoint": 2,
+              "cluster": "0012_MultistateInputBasic",
+              "attribute": "0055_PresentValue"
+            }
+          ]
+        },
+        {
+          "type": "Name",
+          "value": "Клавиша 2"
+        }
+      ]
+    }
+  ],
+  "options": [
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "4003_StartUpOnOff"
+        }
+      ],
+      "name": "@power_restore_state Реле 1",
+      "type": "Integer",
+      "init": true,
+      "value": 255,
+      "values": [
+        {
+          "value": 0,
+          "name": "@always_off"
+        },
+        {
+          "value": 1,
+          "name": "@always_on"
+        },
+        {
+          "value": 2,
+          "name": "Чередование вкл/выкл"
+        },
+        {
+          "value": 255,
+          "name": "@last_state"
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "4003_StartUpOnOff"
+        }
+      ],
+      "name": "@power_restore_state Реле 2",
+      "type": "Integer",
+      "init": true,
+      "value": 255,
+      "values": [
+        {
+          "value": 0,
+          "name": "@always_off"
+        },
+        {
+          "value": 1,
+          "name": "@always_on"
+        },
+        {
+          "value": 2,
+          "name": "Чередование вкл/выкл"
+        },
+        {
+          "value": 255,
+          "name": "@last_state"
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "0010_SwitchActions"
+        }
+      ],
+      "name": "Режим выключателя 1",
+      "description": "Выберите, как должен работать выключатель:\n - Вкл/Выкл: Конда выключатель физически переключается в положение 1, он всегда отправляет команду ON (выключить), а когда в положение 2 - отправляет команду OFF (выключить) \n- Выкл/Вкл: Аналогично предыдущему, но наоборот\n- Простое переключение: Любое нажатие кнопки переключит реле и отправить команду TOGGLE привязанным устройствам\n- Умная синхронизация: Нажатие кнопки переключит реле и отправит такую команду ON/OFF, которые синхронизируют реле с привязанными устройствами\n- Умная синхронизация наоборот: Нажатие кнопки переключит реле и отправит такую команду ON/OFF, чтобы привязанные устройства оказались в противоположном состоянии",
+      "type": "Integer",
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Вкл/Выкл",
+            "en": "on_off"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Выкл/Вкл",
+            "en": "off_on"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Простое переключение",
+            "en": "toggle_simple"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Умная синхронизация",
+            "en": "toggle_smart_sync"
+          }
+        },
+        {
+          "value": 4,
+          "name": {
+            "ru": "Умная синхронизация наоборот",
+            "en": "toggle_smart_opposite"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "0010_SwitchActions"
+        }
+      ],
+      "name": "Режим выключателя 2",
+      "description": "Выберите, как должен работать выключатель:\n - Вкл/Выкл: Конда выключатель физически переключается в положение 1, он всегда отправляет команду ON (выключить), а когда в положение 2 - отправляет команду OFF (выключить) \n- Выкл/Вкл: Аналогично предыдущему, но наоборот\n- Простое переключение: Любое нажатие кнопки переключит реле и отправить команду TOGGLE привязанным устройствам\n- Умная синхронизация: Нажатие кнопки переключит реле и отправит такую команду ON/OFF, которые синхронизируют реле с привязанными устройствами\n- Умная синхронизация наоборот: Нажатие кнопки переключит реле и отправит такую команду ON/OFF, чтобы привязанные устройства оказались в противоположном состоянии",
+      "type": "Integer",
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Вкл/Выкл",
+            "en": "on_off"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Выкл/Вкл",
+            "en": "off_on"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Простое переключение",
+            "en": "toggle_simple"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Умная синхронизация",
+            "en": "toggle_smart_sync"
+          }
+        },
+        {
+          "value": 4,
+          "name": {
+            "ru": "Умная синхронизация наоборот",
+            "en": "toggle_smart_opposite"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF00_switchMode"
+        }
+      ],
+      "name": "Тип кнопки 1",
+      "description": "Тип выключателя для управления состоянием",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Переключатель",
+            "en": "toggle"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Моментный (возвратный) выключатель",
+            "en": "momentary"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Моментный (возвратный) нормально-замкнутый выключатель",
+            "en": "momentary_nc"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF00_switchMode"
+        }
+      ],
+      "name": "Тип кнопки 2",
+      "description": "Тип выключателя для управления состоянием",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Переключатель",
+            "en": "toggle"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Моментный (возвратный) выключатель",
+            "en": "momentary"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Моментный (возвратный) нормально-замкнутый выключатель",
+            "en": "momentary_nc"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF01_relayMode"
+        }
+      ],
+      "name": "Режим реле 1",
+      "description": "Когда включать/выключать реле",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Никогда (Отвязано)",
+            "en": "Detached"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Начало нажатия",
+            "en": "press_start"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Короткое нажатие",
+            "en": "short_press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долгое нажатие",
+            "en": "long_press"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF01_relayMode"
+        }
+      ],
+      "name": "Режим реле 2",
+      "description": "Когда включать/выключать реле",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Никогда (Отвязано)",
+            "en": "Detached"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Начало нажатия",
+            "en": "press_start"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Короткое нажатие",
+            "en": "short_press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долгое нажатие",
+            "en": "long_press"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF05_bindedMode"
+        }
+      ],
+      "name": "Режим привязанных устройств 1",
+      "description": "Когда включать/выключать привязанные устройства",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 1,
+          "name": {
+            "ru": "Начало нажатия",
+            "en": "press_start"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Короткое нажатие",
+            "en": "short_press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долгое нажатие",
+            "en": "long_press"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF05_bindedMode"
+        }
+      ],
+      "name": "Режим привязанных устройств 2",
+      "description": "Когда включать/выключать привязанные устройства",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 1,
+          "name": {
+            "ru": "Начало нажатия",
+            "en": "press_start"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Короткое нажатие",
+            "en": "short_press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долгое нажатие",
+            "en": "long_press"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF03_longPressDuration"
+        }
+      ],
+      "name": "Продолжительность долгого нажатия 1",
+      "description": "Как долго держать кнопку 1 для долгого нажатия",
+      "type": "Integer",
+      "value": 800,
+      "unit": "ms",
+      "minValue": 0,
+      "maxValue": 5000
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF03_longPressDuration"
+        }
+      ],
+      "name": "Продолжительность долгого нажатия 2",
+      "description": "Как долго держать кнопку 2 для долгого нажатия",
+      "type": "Integer",
+      "value": 800,
+      "unit": "ms",
+      "minValue": 0,
+      "maxValue": 5000
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF04_levelMoveRate"
+        }
+      ],
+      "name": "Скорость изменения уровня 1",
+      "description": "Скорость изменения (диммирования) в шага за миллисекунду",
+      "type": "Integer",
+      "value": 50,
+      "minValue": 1,
+      "maxValue": 255
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF04_levelMoveRate"
+        }
+      ],
+      "name": "Скорость изменения уровня 2",
+      "description": "Скорость изменения (диммирования) в шага за миллисекунду",
+      "type": "Integer",
+      "value": 50,
+      "minValue": 1,
+      "maxValue": 255
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0012_MultistateInputBasic",
+          "attribute": "0055_PresentValue"
+        }
+      ],
+      "name": "Состояние кнопки 1",
+      "description": "В каком состоянии находится кнопка: отпущена, нажата или долго зажата",
+      "type": "Integer",
+      "write": false,
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Отпущена",
+            "en": "released"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Нажата",
+            "en": "press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долго зажата",
+            "en": "long_press"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Включено",
+            "en": "position_on"
+          }
+        },
+        {
+          "value": 4,
+          "name": {
+            "ru": "Выключено",
+            "en": "position_off"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0012_MultistateInputBasic",
+          "attribute": "0055_PresentValue"
+        }
+      ],
+      "name": "Состояние кнопки 2",
+      "description": "В каком состоянии находится кнопка: отпущена, нажата или долго зажата",
+      "type": "Integer",
+      "write": false,
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Отпущена",
+            "en": "released"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Нажата",
+            "en": "press"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Долго зажата",
+            "en": "long_press"
+          }
+        },
+        {
+          "value": 3,
+          "name": {
+            "ru": "Включено",
+            "en": "position_on"
+          }
+        },
+        {
+          "value": 4,
+          "name": {
+            "ru": "Выключено",
+            "en": "position_off"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 3,
+          "cluster": "0006_OnOff",
+          "attribute": "FF01_relayIndicatorMode"
+        }
+      ],
+      "name": "Режим индикатора 1",
+      "description": "Режим работы светодиода-индикатора реле",
+      "type": "Integer",
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Одинаково",
+            "en": "same"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Наоборот",
+            "en": "opposite"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Вручную",
+            "en": "manual"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 4,
+          "cluster": "0006_OnOff",
+          "attribute": "FF01_relayIndicatorMode"
+        }
+      ],
+      "name": "Режим индикатора 2",
+      "description": "Режим работы светодиода-индикатора реле",
+      "type": "Integer",
+      "value": 0,
+      "values": [
+        {
+          "value": 0,
+          "name": {
+            "ru": "Одинаково",
+            "en": "same"
+          }
+        },
+        {
+          "value": 1,
+          "name": {
+            "ru": "Наоборот",
+            "en": "opposite"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "Вручную",
+            "en": "manual"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0000_Basic",
+          "attribute": "FF02_multiPressResetCount"
+        }
+      ],
+      "name": "Количество нажатий для сброса/спаривания",
+      "description": "Сколько раз надо нажать для сброса настроек (0 = отключено)",
+      "type": "Integer",
+      "value": 10,
+      "minValue": 0,
+      "maxValue": 255
+    }
+  ]
+}
