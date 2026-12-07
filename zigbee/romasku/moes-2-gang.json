@@ -114,6 +114,18 @@
           "cluster": "0006_OnOff",
           "attribute": "FF02_relayIndicator",
           "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF02_relayIndex",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF02_relayIndex",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
         }
       ]
     },
@@ -265,7 +277,7 @@
         },
         {
           "type": "ServiceLabelIndex",
-          "value": 1
+          "value": 2
         }
       ]
     },
@@ -706,6 +718,62 @@
         {
           "endpoint": 1,
           "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF02_relayIndex"
+        }
+      ],
+      "name": "Кнопка 1 управляет",
+      "type": "Integer",
+      "value": 1,
+      "values": [
+        {
+          "value": 1,
+          "name": {
+            "ru": "реле 1",
+            "en": "relay 1"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "реле 2",
+            "en": "relay 2"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 2,
+          "cluster": "0007_OnOffSwitchConfiguration",
+          "attribute": "FF02_relayIndex"
+        }
+      ],
+      "name": "Кнопка 2 управляет",
+      "type": "Integer",
+      "value": 2,
+      "values": [
+        {
+          "value": 1,
+          "name": {
+            "ru": "реле 1",
+            "en": "relay 1"
+          }
+        },
+        {
+          "value": 2,
+          "name": {
+            "ru": "реле 2",
+            "en": "relay 2"
+          }
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0007_OnOffSwitchConfiguration",
           "attribute": "FF05_bindedMode"
         }
       ],
@@ -814,7 +882,7 @@
         }
       ],
       "name": "Скорость изменения уровня 1",
-      "description": "Скорость изменения (диммирования) в шага за миллисекунду",
+      "description": "Скорость изменения (диммирования) в шагах за миллисекунду",
       "type": "Integer",
       "value": 50,
       "minValue": 1,
@@ -829,7 +897,7 @@
         }
       ],
       "name": "Скорость изменения уровня 2",
-      "description": "Скорость изменения (диммирования) в шага за миллисекунду",
+      "description": "Скорость изменения (диммирования) в шагах за миллисекунду",
       "type": "Integer",
       "value": 50,
       "minValue": 1,
